@@ -1,43 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700&family=DM+Sans:wght@400;500&family=Spline+Sans+Mono:wght@400;500&family=Vazirmatn:wght@400;600&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Manrope', system-ui, sans-serif;
+  --font-display: 'League Spartan', 'Vazirmatn', system-ui, sans-serif;
+  --font-sans: 'DM Sans', 'Vazirmatn', system-ui, sans-serif;
+  --font-mono: 'Spline Sans Mono', ui-monospace, monospace;
+  --color-paper: #fbfbf9;
+  --color-panel: #ffffff;
+  --color-ink: #1a1c1f;
+  --color-muted: #5e6469;
+  --color-line: #e7e6e1;
+  --color-accent: #d97706;
+  --color-onaccent: #1d1204;
+  --radius: 10px;
 }
 
-html {
-  font-family: var(--font-sans);
-}
-
-body {
-  background-color: #f5f5f5;
-  color: #181818;
-}
-
-h1, h2, h3 {
-  text-wrap: balance;
-}
-
-p, span, label {
-  text-wrap: pretty;
-}
-
-button, a, input, select, textarea {
-  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-button:active, a:active {
-  transform: scale(0.98);
-}
-
-:focus-visible {
-  outline: 2px solid #181818;
-  outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
-}
+html { scroll-behavior: smooth; }
+body { background-color: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; font-weight: 600; }
+p { text-wrap: pretty; }
+html[dir='rtl'] body { font-family: 'Vazirmatn', system-ui, sans-serif; }
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3 { font-family: 'Vazirmatn', system-ui, sans-serif; letter-spacing: 0; }
+.mono { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+html[dir='rtl'] .mono { font-family: 'Vazirmatn', system-ui, sans-serif; letter-spacing: 0; text-transform: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }

@@ -1,1 +1,262 @@
-{"addTask":"Add task","allProjects":"All projects","appName":"Taskflow","appTagline":"Keep every task in one place","arabic":"Arabic","cancel":"Cancel","clearFilters":"Clear filters","close":"Close","completedLabel":"Completed","confirmDelete":"Delete","create":"Create","delete":"Delete","deleteProjectConfirm":"Delete this project? Its tasks will move to no project.","deleteTask":"Delete task","deleteTaskConfirm":"Delete this task? This cannot be undone.","deleted":"Deleted","demoLabel":"Demo data","demoNote":"These are demo tasks. You can edit or delete them.","dueDate":"Due date","dueToday":"Due today","dueTomorrow":"Due tomorrow","edit":"Edit","editTask":"Edit task","emptyBody":"Add your first task and it will show up here. You can give it a due date, a priority and a project.","emptySearchBody":"Try a different word, or clear the filters to see all tasks.","emptySearchTitle":"No tasks match this search","emptyTitle":"No tasks here yet","english":"English","filterActive":"Active","filterAll":"All","filterCompleted":"Completed","filterPriority":"Priority","footerNote":"Your tasks stay in this browser only.","language":"Language","markDone":"Mark done","markTodo":"Mark as todo","menu":"Menu","newProject":"New project","newTask":"New task","noDueDate":"No due date","noProject":"No project","notes":"Notes","notesPlaceholder":"Add details, links or steps","overdue":"Overdue","priority":"Priority","priorityAll":"All priorities","priorityHigh":"High","priorityLow":"Low","priorityMedium":"Medium","project":"Project","projectName":"Project name","projectNamePlaceholder":"Name your project","projects":"Projects","rename":"Rename","save":"Save","saved":"Saved","searchLabel":"Search tasks by title or notes","searchPlaceholder":"Search tasks","skipToContent":"Skip to content","sortCreated":"Creation date","sortDueDate":"Due date","sortLabel":"Sort by","sortPriority":"Priority","statsActive":"Active","statsCompleted":"Completed","statsOverdue":"Overdue","statsTotal":"Total tasks","status":"Status","statusDone":"Done","statusInProgress":"In progress","statusTodo":"Todo","tasksCount":"tasks","title":"Title","titlePlaceholder":"What needs doing","titleRequired":"Add a title before saving."}
+{
+  "nav": {
+    "product": "Product",
+    "features": "What it does",
+    "how": "Setup",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Start a board",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "For teams of five to fifteen",
+    "title": "The board that shows who is drowning",
+    "subtitle": "Taskrail keeps one board per team and puts a number next to every name: how many tasks they carry, how many are late, and how many are waiting on someone else. No sprint ceremony required.",
+    "proof": "Workload per person · late tasks · waiting-on list",
+    "trust": "1,700 teams, average size 8",
+    "photoAlt": "A team working through a plan on a whiteboard",
+    "caption": "One board, and a number beside every name"
+  },
+  "panel": {
+    "label": "This morning",
+    "note": "The waiting-on column is the one nobody else shows you.",
+    "items": [
+      {
+        "name": "Hala",
+        "meta": "6 open · 1 late · 2 waiting",
+        "value": "6"
+      },
+      {
+        "name": "Omar",
+        "meta": "11 open · 4 late · 0 waiting",
+        "value": "11"
+      },
+      {
+        "name": "Nour",
+        "meta": "3 open · 0 late · 5 waiting",
+        "value": "3"
+      },
+      {
+        "name": "Waiting on client",
+        "meta": "3 tasks blocked for 6 days",
+        "value": "3"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "1,700",
+        "label": "teams on one board each"
+      },
+      {
+        "value": "8",
+        "label": "average team size"
+      },
+      {
+        "value": "2",
+        "label": "minutes to set up a board"
+      },
+      {
+        "value": "0",
+        "label": "ceremonies you have to adopt"
+      }
+    ],
+    "note": "No sprints, no story points, no velocity chart to explain to anyone."
+  },
+  "problem": {
+    "eyebrow": "Why Taskrail",
+    "title": "The board looks fine and two people are drowning",
+    "text": "A kanban board shows columns, not capacity. The person with eleven tasks and the person with three look identical from above, and the task blocked for a week sits in \"in progress\" forever.",
+    "items": [
+      {
+        "title": "Load, visible",
+        "text": "A count next to every name, so rebalancing is a decision you can see rather than a guess."
+      },
+      {
+        "title": "Waiting is a state",
+        "text": "Tasks waiting on a client, a supplier or another team leave the board and get their own list with days waited."
+      },
+      {
+        "title": "Late, not urgent",
+        "text": "Late tasks surface on the day they slip, not in a Friday report."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What it does",
+    "title": "Five things, done properly",
+    "items": [
+      {
+        "title": "One board per team",
+        "text": "To do, doing, waiting, done. You can rename them, but not add nine more."
+      },
+      {
+        "title": "Workload per person",
+        "text": "Open, late and waiting counts beside each name, updated as tasks move."
+      },
+      {
+        "title": "Waiting-on list",
+        "text": "Every blocked task with who it waits on and how many days it has waited."
+      },
+      {
+        "title": "Recurring tasks",
+        "text": "The monthly report and the weekly check, created on schedule without a reminder."
+      },
+      {
+        "title": "A weekly summary",
+        "text": "One email on Sunday night: what closed, what slipped, who is carrying the most."
+      },
+      {
+        "title": "Client view",
+        "text": "A read-only link for a client that shows only their tasks, with no internal notes."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Setup",
+    "title": "Two minutes",
+    "items": [
+      {
+        "title": "Name the team",
+        "text": "Invite people by email. No onboarding call, no import required."
+      },
+      {
+        "title": "Move this week's work",
+        "text": "Add the tasks already in your head or your group chat, with an owner and a date."
+      },
+      {
+        "title": "Read the numbers on Friday",
+        "text": "The weekly summary tells you who to move work away from, before it becomes a resignation."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Teams",
+    "title": "What changed",
+    "items": [
+      {
+        "quote": "The waiting-on list ended a two-week silence with a supplier. Nobody had noticed the task had been blocked since the 3rd.",
+        "name": "Hala Mostafa",
+        "role": "Operations lead",
+        "avatar": "avatar-2.jpg"
+      },
+      {
+        "quote": "We tried three tools with sprints and story points. This one we still use eight months later because it is one board.",
+        "name": "Omar Galal",
+        "role": "Studio owner",
+        "avatar": "avatar-1.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per person",
+    "subtitle": "One board per team on every plan. You pay for people.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "two months free",
+    "note": "Prices in EGP per person. Cancel any time.",
+    "popular": "Most teams",
+    "tiers": [
+      {
+        "name": "Team",
+        "desc": "Up to 15",
+        "priceMonthly": "EGP 180",
+        "priceYearly": "EGP 1,800",
+        "period": "per person",
+        "features": [
+          "One board",
+          "Workload counts",
+          "Waiting-on list",
+          "Weekly summary"
+        ],
+        "cta": "Start a board"
+      },
+      {
+        "name": "Studio",
+        "desc": "Several teams",
+        "priceMonthly": "EGP 240",
+        "priceYearly": "EGP 2,400",
+        "period": "per person",
+        "features": [
+          "Boards per team",
+          "Client view",
+          "Recurring tasks",
+          "Priority support"
+        ],
+        "cta": "Start a board"
+      },
+      {
+        "name": "Company",
+        "desc": "20 and up",
+        "priceMonthly": "EGP 320",
+        "priceYearly": "EGP 3,200",
+        "period": "per person",
+        "features": [
+          "Cross-team view",
+          "Permissions",
+          "API access",
+          "Named onboarding"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you start",
+    "items": [
+      {
+        "q": "Does it do sprints?",
+        "a": "No. It is a board with dates and owners. If you already run sprints elsewhere, Taskrail is the place the work is actually tracked."
+      },
+      {
+        "q": "Can clients see the board?",
+        "a": "They get a read-only link showing only their tasks, with internal notes hidden."
+      },
+      {
+        "q": "What happens to finished tasks?",
+        "a": "They stay searchable for a year, then archive. The weekly summary keeps the history that matters."
+      }
+    ]
+  },
+  "final": {
+    "title": "Start a board",
+    "text": "Move this week's work onto one board and see who is carrying too much.",
+    "cta": "Start a board",
+    "note": "Free for 5 people · No card · One board per team",
+    "photoAlt": "Colleagues talking at a shared desk"
+  },
+  "form": {
+    "label": "Work email",
+    "placeholder": "you@team.com",
+    "button": "Start a board",
+    "errorRequired": "Enter your work email to start.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your board link is on its way.",
+    "privacyNote": "We use your email to send the board link only."
+  },
+  "footer": {
+    "tagline": "One board per team, a workload count beside every name, and a list of everything waiting on somebody else.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo product notice. Taskrail keeps your board and deletes it 30 days after cancellation.",
+    "termsText": "This is a demo product notice. Plans are per person, monthly or yearly, cancellable any time."
+  },
+  "cookie": {
+    "text": "We use cookies to keep your board open and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo product",
+    "backTop": "Back to top"
+  }
+}
